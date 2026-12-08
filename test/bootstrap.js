@@ -1,4 +1,4 @@
-import { register } from 'node:module'
-import { pathToFileURL } from 'node:url'
+import { registerHooks } from 'node:module'
+import { resolve } from './loader.js'
 
-register('./test/loader.js', pathToFileURL('./'))
+registerHooks({ resolve })

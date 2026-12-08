@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout rerum_server_nodejs
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout receiver repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: cubap/rerum_openapi
           ref: main
